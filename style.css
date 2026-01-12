@@ -10,6 +10,10 @@
     color: rgb(79, 120, 138);
 }
 
+.number_three{
+    color: rgb(248, 75, 75);
+}
+
 h1{
     font-family: Arial, Helvetica, sans-serif;
     font-style: bold;
@@ -33,4 +37,12 @@ p{
   display: block;
   margin-left: auto;
   margin-right: auto;
+}
+
+html {
+  cursor: url(img/whitecursor.png), auto;
+}
+
+a {
+  cursor: url(img/8ballcursor.png), auto;
 }
